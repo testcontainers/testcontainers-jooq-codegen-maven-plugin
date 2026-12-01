@@ -12,8 +12,8 @@
         <java.version>21</java.version>
         <testcontainers.version>2.0.5</testcontainers.version>
         <testcontainers-jooq-codegen-maven-plugin.version>1.0.0</testcontainers-jooq-codegen-maven-plugin.version>
-        <jooq.version>3.21.7</jooq.version>
-        <mariadb.version>3.5.10</mariadb.version>
+        <jooq.version>3.21.10</jooq.version>
+        <mariadb.version>4.0.0</mariadb.version>
     </properties>
 
     <dependencies>
